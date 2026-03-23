@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+	--color-black: #1c232b;
+	--color-grey: #6c7289;
+	--color-cream: #f2eae2;
+	--color-white: #ffffff;
+	--color-green-500: #3d8168;
+	--color-green-700: #1a4032;
+
+	--font-famiily-montserrat: 'Montserrat', sans-serif;
+	--font-family-fraunces: 'Fraunces', serif;
+}
+
+html {
+	font-family: var(--font-famiily-montserrat);
+}
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	width: 100%;
+	height: 100dvh;
+	background-color: var(--color-cream);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.maincontainer {
+	background-color: var(--color-white);
+	border-radius: 0 8px 8px 0;
+	display: flex;
+	flex-direction: row;
+	width: 600px;
+	height: 456px;
+}
+
+.maincontainer__photocontainer {
+	display: flex;
+	justify-content: center;
+}
+
+.maincontainer__photocontainer img {
+	border-radius: 8px 0 0 8px;
+}
+
+.maincontainer__textcontainer {
+	padding: 32px;
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.textcontainer__producttext {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.producttext__kind {
+	font-size: 12px;
+	letter-spacing: 5px;
+	color: var(--color-grey);
+}
+
+.producttext__title {
+	font-family: var(--font-family-fraunces);
+	font-size: 32px;
+	font-weight: 700;
+}
+
+.producttext__description {
+	color: var(--color-grey);
+	font-size: 14px;
+}
+
+.textcontainer__price {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+
+.price__newprice {
+	color: var(--color-green-500);
+	font-family: var(--font-family-fraunces);
+	font-size: 32px;
+	font-weight: 700;
+}
+
+.price__oldprice {
+	color: var(--color-grey);
+	font-size: 13px;
+	text-decoration: line-through;
+}
+
+.textcontainer__cartbutton {
+	background-color: var(--color-green-500);
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	padding: 16px 32px;
+	border-radius: 8px;
+}
+
+.textcontainer__cartbutton:hover {
+	cursor: pointer;
+	background-color: var(--color-green-700);
+}
+
+.cartbutton__text {
+	color: var(--color-white);
+	font-weight: 700;
+	font-size: 14px;
+}
+
+@media screen and (max-width: 700px) {
+	.maincontainer {
+		flex-direction: column;
+		width: max-content;
+		height: max-content;
+		margin: 0 30px;
+		border-radius: 8px;
+	}
+
+	.maincontainer__photocontainer {
+		padding: 32px;
+	}
+
+	.maincontainer__photocontainer img {
+		width: 100%;
+		max-width: 260px;
+		min-width: 260px;
+		height: 342px;
+		border-radius: 8px;
+	}
+}
